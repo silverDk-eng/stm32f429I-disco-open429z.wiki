@@ -2,6 +2,8 @@ Welcome to the stm32f429I-disco-open429z wiki!
 
 _# **STM32F429 USB_OTG_HS mode and internal FS Phy select Device_Only can work!!**_
 **<br>다음 설정으로 진행해야 정상 인식이 가능하다.**
+<br>_실제로, USB_OTG_HS - internal FS Phy 사용시, #define USB_OTG_FS ((USB_OTG_GlobalTypeDef *) USB_OTG_FS_PERIPH_BASE)를 사용._
+<br>_즉, STM32F429 USB FS IP를 사용(Memory MAP : FS_PERIPH_BASE)_
 1. 우선 다음 설정에서 internal DMA를 미사용하는 형식으로 진행해보자. 
 2. To Do, 1번 No DMA에서 DMA 방식으로 진행해보자.
 <br><img width="196" height="91" alt="image" src="https://github.com/user-attachments/assets/3990ed31-1137-4995-a492-40263bd55b3f" />
