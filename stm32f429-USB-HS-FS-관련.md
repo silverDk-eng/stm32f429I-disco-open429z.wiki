@@ -9,6 +9,7 @@ _# **STM32F429 USB_OTG_HS mode and internal FS Phy select Device_Only can work!!
 <img width="331" height="103" alt="image" src="https://github.com/user-attachments/assets/68791425-dee0-4a66-9c5e-7cc4f8f36fa5" />
 <img width="280" height="137" alt="image" src="https://github.com/user-attachments/assets/6ee1812c-5200-487c-b79a-9693731a5845" /> 
 <img width="298" height="175" alt="image" src="https://github.com/user-attachments/assets/67bc32b6-628a-42e3-b1f3-ab8cbe27f07e" />
+<img width="751" height="541" alt="image" src="https://github.com/user-attachments/assets/659d5ddf-9015-4605-ac36-0faa9b84d05a" />
 
 USB OTG 모드를 HS로 설정하여도 내부 파이 사용시에는 최대 12Mbit/s 속도로 제공되며, 외부 파이를 사용할 경우에는60Mbit/s 속도를 제공하나 내부 파이를 사용하기 때문에 HS 모드를 사용하여도 USB 속도는 최대 12Mbit로 제한된다.
 <br><img width="209" height="80" alt="image" src="https://github.com/user-attachments/assets/1cb2c02d-22b4-44a7-a18b-48b648670740" />
