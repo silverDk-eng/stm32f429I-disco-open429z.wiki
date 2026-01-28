@@ -1,3 +1,10 @@
+uart5 command line 으로 동작. 
+1. 명령어 : "led_on", led_off" 으로 Led on/off 테스트. 
+2. uart는 인터럽트 방식으로 '1' byte 당, 인터럽트 발생. 
+ 2.1 receive interrupt -> FIFO buffer push
+ 2.2 FIFO buffer에서 POP해서 command parse.
+3. tx는 어떤 방식으로 데이타를 건내줄까? 
+ -> DMA로 보낼지, polling으로 보낼지. 
 
 <br>uart1_rx : DMA2, stream5, channel4
 <br>uart5_rx : DMA1, stream0, channel4 
