@@ -1,5 +1,8 @@
 ### [FMC Controller]
-Flexible memory controller (FMC)
+**<Discovery Board에서 다루는 SDRAM: 64Mbit Capa : IS42S16400J>**
+******<br>1 Meg Bits x 16 Bits x 4 Banks (64-MBIT) SYNCHRONOUS DYNAMIC RAM**
+<br>
+<br>Flexible memory controller (FMC)
 <br>• The NOR/PSRAM memory controller
 <br>• The NAND/PC Card memory controller
 <br>• The Synchronous DRAM (SDRAM/Mobile LPSDR SDRAM) controller
